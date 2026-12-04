@@ -47,6 +47,7 @@ For slides rendered to PDF or presentation notes for offline reading, download t
 ## Lightning Talks
 
 - [Adventures in /proc](AdventuresInProc.md)
+- [eMudhra](eMudhra/index.md)
 - [GPL](GPL.md)
 - [IRC](IRC.md)
 - [Laravel](laravel/Laravel.md)
