@@ -42,11 +42,13 @@ For slides rendered to PDF or presentation notes for offline reading, download t
 - [Tmux](tmux.md)
 - [Vim](https://crosse.github.io/vim_tutorial/) (External)
 - [Vim + Markdown](Vim.md)
+- [Why Nix](https://github.com/nmcicchi/Why-Nix) (External)
 - [Window Managers and Desktop Environments](window-and-desktop-environments.md)
 
 ## Lightning Talks
 
 - [Adventures in /proc](AdventuresInProc.md)
+- [eMudhra](eMudhra/index.md)
 - [GPL](GPL.md)
 - [IRC](IRC.md)
 - [Laravel](laravel/Laravel.md)
@@ -56,6 +58,7 @@ For slides rendered to PDF or presentation notes for offline reading, download t
 - [Starlink](starlink/index.md)
 - [Systemd Security](Systemd-security.md)
 - [TLS](TLS.md)
+- [Wayland WM Demo](https://github.com/nmcicchi/Wayland-WM-demo) (external)
 - [zstd](zstd/index.md)
 
 ## Virtual Machine
